@@ -1,0 +1,7 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    path: /usr/share/filebeat/logs/app.log
+
+output.logstash:
+  hosts: ["logstash:5000"]
